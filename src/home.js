@@ -5,7 +5,7 @@ function loadHome() {
     content.innerHTML = '';
 
     const headline = document.createElement('h1');
-    headline.textContent = 'Welcome to Ducky Boba!';
+    headline.textContent = 'Welcome!';
 
     const description = document.createElement('p');
     description.textContent = 'Enjoy a fun boba place with a pond of ducks.';
